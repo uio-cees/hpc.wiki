@@ -98,12 +98,3 @@ You can use a job script: collect a bunch of commands and put them in an executa
 Here is a [sample slurm script](link) that you can modify based on your needs!
 
 
-#Advanced users
-##Tips and Tricks
-* file and folder permissions
-* bash_login file
-* making
-##Tutorials
-##Useful Links
-
-
