@@ -2,7 +2,6 @@ Setting up your environment:
 
 ```
 module load python2/2.7.3
-cd /projects/cees/src/env_pbjelly/
 . /projects/cees/src/env_pbjelly/bin/activate
 export PYTHONPATH=/projects/cees/src/env_pbjelly/151203_pbhoney/lib/python2.7/site-packages:$PYTHONPATH
 module load samtools/1.1 smrtanalysis/2.3.0
