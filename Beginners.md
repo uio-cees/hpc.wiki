@@ -8,7 +8,7 @@ You will need a guest researcher account. Your collaborator from UiO will need t
 
 __Subscribe to mailing lists__
 
-##Loging in
+##Logging in
 
 ### 1. The cod nodes
 * To log in type the following command into your command line interface:
