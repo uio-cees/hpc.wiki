@@ -1,3 +1,20 @@
+## Which projects can I submit jobs to on abel?
+
+Log in to abel and run
+
+````
+projects
+```
+
+You should see
+
+```
+cees
+nn9244k
+```
+
+In addition to these two, you can also submit jobs to the (small!) 'uio' queue
+
 ## 'Almost out of CPU hours' warning
 
 When submitting a job to the slurm queue, you may see a warning similar to this one:
