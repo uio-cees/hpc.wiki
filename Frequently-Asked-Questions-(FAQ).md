@@ -36,5 +36,5 @@ Solutions:
 - set up your job so that it reserves fewer hours
 - ask others to do the same
 - switch to the 'cees' queue
-- wait for the new allocation period
+- wait for the new allocation period (April 1st or October 1st)
 - if it is still early in the allocation period, suggest we ask for more hours
