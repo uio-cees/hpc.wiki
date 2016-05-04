@@ -1,4 +1,4 @@
-The following computer resources are available, the use of which is explained on this wiki here (FIXIT - fix link).
+The following computer resources are available, the use of which is explained on this wiki here (FIXME - fix link).
 
 ![Computer resources](https://cdn.rawgit.com/uio-cees/hpc/master/images/HPC_resources_cees_v1.0.svg)
 
@@ -8,10 +8,10 @@ We own three nodes (cod5, cod6 and cod7), each with 64 CPUs, 1.5 TB RAM, and 2 x
 
 ###Rented
 
-Diskspace at /projects/cees, at the time of writing 100 TB, wich is automatically backed up. We have to pay a yearly fee to use this disk space. See here (FIXIT - fix link) for how to use this resource.
+Diskspace at /projects/cees, at the time of writing 100 TB, wich is automatically backed up. We have to pay a yearly fee to use this disk space. See here (FIXME - fix link) for how to use this resource.
 
 ###Allocated
 
-On the UiO supercomputer 'Abel', we have an allocation for a certain amount of CPU hours. For more detail, see Abel use (FIXIT - fix link).
+On the UiO supercomputer 'Abel', we have an allocation for a certain amount of CPU hours. For more detail, see Abel use (FIXME - fix link).
 
-For archiving data, we have an allocation on 'Norstore' (a national infrastructure for the management, curation and long-term archiving of digital scientific data). See here (FIXIT - fix link) for how to use this resource. 
+For archiving data, we have an allocation on 'Norstore' (a national infrastructure for the management, curation and long-term archiving of digital scientific data). See here (FIXME - fix link) for how to use this resource. 
