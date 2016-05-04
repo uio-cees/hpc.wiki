@@ -1,19 +1,21 @@
 Organization of CEES projects
-CEES projects are organised as follows: /projects/cees is the main area. Access is for those in the seq454 unix user group (the name is a relict from when we first started using this area). Please check that files and folders you create have the right permissions:
+The path to the CEES projects folder is: /projects/cees. When getting access to abel through CEES you are also added to the unix user group seq454. The cees folder and all its subfolder should allow access to this seq454. Please check that files and folders you create have the right permissions:
 
-chgrp -R seq454 yourfolder
+Change group recursively to seq454 on your folder:
 
-chmod -R 770 yourfolder
+`chgrp -R seq454 yourfolder`
 
-chmod -R g+s yourfolder
+Set permissions recursively to read, write, and execute for owner and group and no permission for other unix users:
 
-The last command ensures that the chosen permissions are given to new files and folders as well.
+`chmod -R 770 yourfolder`
+
+Ensures that the chosen permissions are given to new files and folders as well.
+
+`chmod -R g+s yourfolder`
+
 
 It is possible to restrict access to a subgroup of those that are inn the seq454 group, please ask Lex Nederbragt.
 
-
-
-[CEES projects](https://cdn.rawgit.com/uio-cees/hpc/master/images/CEES_projects.svg)
 
 <a href="https://cdn.rawgit.com/uio-cees/hpc/master/images/CEES_projects.svg">
   <img src="https://cdn.rawgit.com/uio-cees/hpc/master/images/CEES_projects.svg" width="100%" height="500
