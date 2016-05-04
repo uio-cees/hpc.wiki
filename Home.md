@@ -5,7 +5,7 @@ We are going to port over the wiki here. Until then, please use [the current wik
 * Compute resources
 * Getting access
 * Mailing lists
-* [User guide](https://github.com/uio-cees/hpc/wiki/_new)
+* [User guide]
 * [Organising your work](https://github.com/uio-cees/hpc/wiki/Organising-your-work)
 * Tips, tricks, useful links
 * How-to's
