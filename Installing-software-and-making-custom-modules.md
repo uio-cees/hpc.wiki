@@ -79,7 +79,8 @@ module whatis freebayes
 on the command line. In order to provide consistent information for each module, we recommend to structure the description as given in the above example, with name, description, URL, and the name of the person that installed the module (you). This will allow users of the module to contact you when questions concerning the module arise.
 The line 
 
-```set               root                 /projects/cees/bin/freebayes/0.9.14/
+```
+set               root                 /projects/cees/bin/freebayes/0.9.14/
 ```
  
 defines a variable 'root' as the directory name of the actual software installation in `/projects/454data/bin/freebayes/0.9.14/`, and with the following line
@@ -103,7 +104,6 @@ freebayes
 ```
  
 to start FreeBayes. In this case, you will actually be running `/projects/cees/bin/freebayes/0.9.14/freebayes`.
-
 
 
 **Note:** see FIXME link [these instructions](https://wiki.uio.no/mn/bio/cees-bioinf/index.php/User_manual_cod_nodes#Setting_up_your_environment) on how to make sure the module system can find our locally installed modules.
