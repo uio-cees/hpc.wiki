@@ -17,7 +17,7 @@ It is possible to restrict access to a subgroup of those that are inn the seq454
 
 ###Overview of the subfolders of /projects/cees
 
-Click the image and hover the mouse over a folder to display a discription
+Click the image and hover the mouse over a folder to display a description
 
 <a href="https://cdn.rawgit.com/uio-cees/hpc/master/images/CEES_projects.svg">
   <img src="https://cdn.rawgit.com/uio-cees/hpc/master/images/CEES_projects.svg" width="100%" height="500
