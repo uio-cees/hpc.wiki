@@ -1,7 +1,5 @@
 
 
-## USEFUL LINKS 
-
 Here are some useful websites for cheatsheets and tutorials for:
 
 1. [UNIX](#UnixSection)
