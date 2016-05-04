@@ -1,3 +1,8 @@
+PBhoney is a tool to use mapped long reads (PacBio) to look for genomic variants.
+
+[Publication](http://bmcbioinformatics.biomedcentral.com/articles/10.1186/1471-2105-15-180)  
+[Software](http://​sourceforge.​net/​projects/​pb-jelly/​)
+
 Setting up your environment:
 
 ```
