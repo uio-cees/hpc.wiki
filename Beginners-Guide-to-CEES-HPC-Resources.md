@@ -1,5 +1,3 @@
-#Beginners Guide to CEES HPC Resources
-
 ##Getting access
 To register for access to CEES computer resources Please fill out this [form](https://nettskjema.uio.no/answer/64174.html).
 
