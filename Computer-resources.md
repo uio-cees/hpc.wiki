@@ -1,5 +1,3 @@
-##Computer resources 
-
 The following computer resources are available, the use of which is explained on this wiki here (FIXIT - fix link).
 
 ![Computer resources](https://cdn.rawgit.com/uio-cees/hpc/master/images/HPC_resources_cees_v1.0.svg)
