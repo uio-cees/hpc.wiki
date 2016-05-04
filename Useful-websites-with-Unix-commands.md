@@ -1,6 +1,6 @@
 ## Useful websites with Unix commands
 
-Here are some useful website with Unix commands
+Here are some useful websites with Unix commands
 
 Please [add (or suggest)](How-to-edit-this-wiki) your favourite website!
 
