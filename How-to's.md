@@ -5,3 +5,4 @@ Some useful how-to's
 * [Using virtualenv on the nodes](Using-virtualenv)
 * [Quickly check the insert size distribution of a new sequencing library](How-to-quickly-check-the-insert-size-distribution-of-a-new-sequencing-library)
 * [Using PBHoney](Using-PBHoney)
+* [Variant calling on Abel](Variant-calling-on-Abel)
