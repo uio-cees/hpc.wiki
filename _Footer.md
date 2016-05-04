@@ -1,1 +1,1 @@
-Go the the [home page](Home)
+Back to the [home page](Home)
