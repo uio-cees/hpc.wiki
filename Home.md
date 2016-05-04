@@ -9,5 +9,5 @@ We are going to port over the wiki here. Until then, please use [the current wik
 * [Organising your work](Organising-your-work)
 * Tips, tricks, useful links
 * [How-to's](How-to's)
-* Yearly reports
+* [Yearly reports](Yearly-reports)
 * Editing this wiki
