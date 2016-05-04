@@ -1,5 +1,4 @@
-##Organization of CEES projects
-
+## Organization of CEES projects
 The path to the CEES projects folder is: /projects/cees. When getting access to abel through CEES you are also added to the unix user group seq454. The cees folder and all its subfolder should allow access to this seq454. Please check that files and folders you create have the right permissions:
 
 Change group recursively to seq454 on your folder:
@@ -17,6 +16,9 @@ Ensures that the chosen permissions are given to new files and folders as well.
 
 It is possible to restrict access to a subgroup of those that are inn the seq454 group, please ask Lex Nederbragt.
 
+##Overview of the subfolders of /projects/cees
+
+Click the image and hover the mouse over a fodler to display a discription
 
 <a href="https://cdn.rawgit.com/uio-cees/hpc/master/images/CEES_projects.svg">
   <img src="https://cdn.rawgit.com/uio-cees/hpc/master/images/CEES_projects.svg" width="100%" height="500
