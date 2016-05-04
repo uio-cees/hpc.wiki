@@ -1,1 +1,1 @@
-Back to the [home page](Home)
+Back to the CEES-HPC wiki [home page](Home)
