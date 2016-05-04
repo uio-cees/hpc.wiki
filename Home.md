@@ -10,4 +10,4 @@ We are going to port over the wiki here. Until then, please use [the current wik
 * Tips, tricks, useful links
 * [How-to's](How-to's)
 * [Yearly reports](Yearly-reports)
-* Editing this wiki
+* [Editing this wiki](https://github.com/uio-cees/hpc/wiki/How-to-edit-this-wiki)
