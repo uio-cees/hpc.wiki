@@ -1,0 +1,1 @@
+We write a yearly report on the resources and bioinformatic activities at CEES. See [here](https://github.com/uio-cees/hpc/tree/master/reports).
