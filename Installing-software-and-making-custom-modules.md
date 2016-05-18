@@ -139,3 +139,6 @@ set ModulesVersion "0.9.14"
 where, again, the first line allows interpretation of this file as a module file, and the second line specifies the version number that is to be used as the default program version.
 
 **Note:** While using the default version may be a handy short-cut at times, it is recommended to explicitly specify program version numbers in all scripts. As the default may change over time, scripts using the default might produce different results if you have to rerun them at later stages.
+
+
+FIXME explain the need to add `module use --append /projects/cees/bin/modules` to `.bash_login` file to enable us of local modules
