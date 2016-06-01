@@ -1,1 +1,0 @@
-Ask to become a member of..
