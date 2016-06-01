@@ -6,4 +6,4 @@
 * [How-to's](How-to's)
 * [Useful links](Useful-links)
 * [Yearly reports](Yearly-reports)
-* [Editing this wiki](https://github.com/uio-cees/hpc/wiki/How-to-edit-this-wiki)
+* [How to help improve this wiki](How-to-help-improve-this-wiki)
