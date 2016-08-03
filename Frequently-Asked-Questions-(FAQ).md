@@ -38,3 +38,7 @@ Solutions:
 - switch to the 'cees' queue
 - wait for the new allocation period (April 1st or October 1st)
 - if it is still early in the allocation period, suggest we ask for more hours
+
+## LC_ problems on MAC (e.g. LC_CTYPE)
+
+Some of the MAC users experience a warning when logging in to abel mentioning LC_CTYPE or something similar. Please have a look [here](http://www.uio.no/english/services/it/research/hpc/abel/help/faq/#toc32) for the solution.
