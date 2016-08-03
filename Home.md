@@ -4,6 +4,7 @@
 * [User guide](User-guide)
 * [Organising your work](Organising-your-work)
 * [How-to's](How-to's)
+* [FAQ](Frequently-Asked-Questions)
 * [Useful links](Useful-links)
 * [Yearly reports](Yearly-reports)
 * [How to help improve this wiki](How-to-help-improve-this-wiki)
