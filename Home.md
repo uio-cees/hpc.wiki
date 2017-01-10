@@ -8,3 +8,5 @@
 * [Useful links](Useful-links)
 * [Yearly reports](Yearly-reports)
 * [How to help improve this wiki](How-to-help-improve-this-wiki)
+
+Missing something? It may not yet have been moved over from our [old wiki](https://wiki.uio.no/mn/bio/cees-bioinf).
