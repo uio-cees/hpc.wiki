@@ -9,4 +9,6 @@
 * [Yearly reports](Yearly-reports)
 * [How to help improve this wiki](How-to-help-improve-this-wiki)
 
+You can also [search this wiki](https://github.com/uio-cees/hpc/search?type=Wikis).
+
 Missing something? It may not yet have been moved over from our [old wiki](https://wiki.uio.no/mn/bio/cees-bioinf).
