@@ -27,7 +27,7 @@ __NOTE: Having your program write a lot over a long time to a file on `/projects
 
 __NOTE: Use compression (gzip, pbzip2) where possible!__
 
-3. For long-term storage of data you do not need regular access to, please use the norstore allocation, see below
+3. For long-term storage of data you do not need regular access to, please use the nird (norstore) allocation, see below
 
 
 ##Long term storage of data  
