@@ -27,27 +27,27 @@ __NOTE: Having your program write a lot over a long time to a file on `/projects
 
 __NOTE: Use compression (gzip, pbzip2) where possible!__
 
-3. For long-term storage of data you do not need regular access to, please use the nird (norstore) allocation, see below
+3. For long-term storage of data you do not need regular access to, please use the NIRD (replacement for norstore) allocation, see below
 
 
 ##Long term storage of data  
 
-*	Long term storage of data that you generally do not need to access: __norstore tape__ (time to recover the data: long)
-*	Long term storage of data you may need to access: __norstore disk__ (time to recover the data: intermediate, rsync to working area )
-*	Data from finished publications: __appropriate database__ (e.g. genbank, SRA), __datadryad__, __figshare__, or __norstore archive__
+*	Long term storage of data that you generally do not need to access: __NIRD tape__ (time to recover the data: long)
+*	Long term storage of data you may need to access: __NIRD disk__ (time to recover the data: intermediate, rsync to working area )
+*	Data from finished publications: __appropriate database__ (e.g. genbank, SRA), __datadryad__, __figshare__, or __NIRD archive__
 *	Storage of project data ( finished analyses) that you need to access occasionally/regularly : __/projects/cees/in_progress__
 
-### Use of norstore 
+### Use of NIRD 
 
 Access : See [getting access]() .  FIXME!
 
 #### Organisation of the area 
 
-*	Command to get into norstore:
+*	Command to get into NIRD:
 
 	`ssh login.nird.sigma2.no`
 
-*	NOTE that you need a separate password for norstore, you cannot use  your UiO password. If you don't know your norstore passwrod, you can reset it at <https://www.metacenter.no/>
+*	NOTE that you need a separate password for NIRD, you cannot use  your UiO password. If you don't know your NIRD passwrod, you can reset it at <https://www.metacenter.no/>
 
 *	When you log in, you will be in the folder `/norstore_osl/home/username`, our data is stored in `/projects/NS9003K`
 
@@ -56,7 +56,7 @@ Access : See [getting access]() .  FIXME!
 	*	projects -> where you can store your files
 * In `/projects/NS9003K/projects`, please use the same foldername as you use on Abel in `/projects/cees/in_progress`. __Add clear README files__
 
-#### To copy files/folders to norstore 
+#### To copy files/folders to NIRD 
 
 **NOTES:**  
 
@@ -71,7 +71,7 @@ Access : See [getting access]() .  FIXME!
 
 
 	######Option 1: 
-	When you are logged in on norstore:
+	When you are logged in on NIRD:
 
 	`cd /projects/NS9003K/projects/path/to/yourfolder
 rsync -av cod5.uio.no:/projects/cees/in_progress/path/to/folder_to_copy`
@@ -86,10 +86,10 @@ rsync -av cod5.uio.no:/projects/cees/in_progress/path/to/folder_to_copy`
 
 	*__NOTE:__* Adding a trailing slash `/` to the folder_to_copy will only copy its content, not the whole folder!
 
-#### Using the norstore tape-storage service 
+#### Using the NIRD tape-storage service 
 
 1.	The tape storage is for storing data which is accessed less 	frequently, or duplicating data stored on a disk.
-	As we have a limited number of files that can be stored on tape (100 	per 1TB of tape space), ALWAYS make a compressed tarball of your d	ata first (i.e., before copying to norstore):
+	As we have a limited number of files that can be stored on tape (100 	per 1TB of tape space), ALWAYS make a compressed tarball of your d	ata first (i.e., before copying to NIRD):
 	
 	`tar -cvzf filename.tgz your_folder`
 
@@ -105,7 +105,7 @@ rsync -av cod5.uio.no:/projects/cees/in_progress/path/to/folder_to_copy`
 
 	*__NOTE:__* This takes a long time for large files, use 'screen'.
 
-	-	Once your file is on norstore, run the same md5sum command and 	compare the output. Alternatively, run this command:
+	-	Once your file is on NIRD, run the same md5sum command and 	compare the output. Alternatively, run this command:
 	
 	`md5sum --check filename.tgz.md5`
 
@@ -113,7 +113,7 @@ rsync -av cod5.uio.no:/projects/cees/in_progress/path/to/folder_to_copy`
 
 2.	To copy the tarball to tape
 
-	*__NOTE:__* You have to be logged in to norstore for this
+	*__NOTE:__* You have to be logged in to NIRD for this
 
 	`WriteToTape filename.tgz NS9003K projects/yourfolder`
 
@@ -125,7 +125,7 @@ rsync -av cod5.uio.no:/projects/cees/in_progress/path/to/folder_to_copy`
 
 	This will, in addition to copying to `/tape/NS9003K/projects/yourfolder`, create a replica under `/replica/NS9003K/projects/yourfolder` (on a different tape)
 
-	You are asked to confirm the job, and be told you will receive an email once the writing is done (the job is queued so you can close the norstore session if you wish).
+	You are asked to confirm the job, and be told you will receive an email once the writing is done (the job is queued so you can close the NIRD session if you wish).
 
 3.	To list files stored on tape
 	
@@ -133,7 +133,7 @@ rsync -av cod5.uio.no:/projects/cees/in_progress/path/to/folder_to_copy`
 4.	Delete a file from tape
 	
 	`DeleteFromTape /tape/NS9003K/projects/yourfolder/yourfile.tgz`
-5.	Copy a file from tape back to the norstore disks
+5.	Copy a file from tape back to the NIRD disks
 	
 	`cpt /tape/NS9003K/projects/yourfolder/yourfile.tgz /projects/NS9003K/projects/path/to/yourfolder`
 6.	List files inside a tarball
