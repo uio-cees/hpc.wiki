@@ -45,7 +45,7 @@ Access : See [getting access]() .  FIXME!
 
 *	Command to get into norstore:
 
-	`ssh login.norstore.uio.no`
+	`ssh login.nird.sigma2.no`
 
 *	NOTE that you need a separate password for norstore, you cannot use  your UiO password. If you don't know your norstore passwrod, you can reset it at <https://www.metacenter.no/>
 
@@ -82,7 +82,7 @@ rsync -av cod5.uio.no:/projects/cees/in_progress/path/to/folder_to_copy`
 	When you are logged in on `abel/cod nodes` :
 
 	`cd /projects/cees/in_progress/path/where/folder_to_copy/is
-	rsync -av folder_to_copy login.norstore.uio.no:/projects/NS9003K/projects/path/to/yourfolder`
+	rsync -av folder_to_copy login.nird.sigma2.no:/projects/NS9003K/projects/path/to/yourfolder`
 
 	*__NOTE:__* Adding a trailing slash `/` to the folder_to_copy will only copy its content, not the whole folder!
 
