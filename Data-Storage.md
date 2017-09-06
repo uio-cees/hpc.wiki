@@ -10,7 +10,7 @@ In addition, the nodes have local discs, currently:
 ##Data storage  
 #####Choosing where to work with your data:  
 
-![Work And Store](https://cdn.rawgit.com/uio-cees/hpc/master/images/WorkAndStore.svg)
+![Work And Store](https://cdn.rawgit.com/uio-cees/hpc/501f5592/images/WorkAndStore.svg)
 
 *	Do not use your abel home area, you only have 200 GB and you are not meant to share data there with others, e.g. your colleagues 
 *	Data on `/projects/cees` is backed up by USIT, but NOT data on `/node/data` and `/node/work`
