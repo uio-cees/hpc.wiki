@@ -14,4 +14,4 @@ Diskspace at /projects/cees, at the time of writing 100 TB, wich is automaticall
 
 On the UiO supercomputer 'Abel', we have an allocation for a certain amount of CPU hours. For more detail, see Abel use (FIXME - fix link).
 
-For archiving data, we have an allocation on 'Norstore' (a national infrastructure for the management, curation and long-term archiving of digital scientific data). See here (FIXME - fix link) for how to use this resource. 
+For archiving data, we have an allocation on 'NIRD' (a national infrastructure for the management, curation and long-term archiving of digital scientific data [previously Norstore]). See here (FIXME - fix link) for how to use this resource. 
