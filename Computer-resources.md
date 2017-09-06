@@ -1,6 +1,6 @@
 The following computer resources are available, the use of which is explained on this wiki here (FIXME - fix link).
 
-![Computer resources](https://cdn.rawgit.com/uio-cees/hpc/master/images/HPC_resources_cees_v1.0.svg)
+![Computer resources](https://cdn.rawgit.com/uio-cees/hpc/501f5592/images/HPC_resources_cees_v1.0.svg)
 
 ###Owned
 
