@@ -12,3 +12,5 @@
 You can also search this wiki using the search box at the top, then choose 'Wikis' from the tabs at the top of the search results.
 
 Missing something? It may not yet have been moved over from our [old wiki](https://wiki.uio.no/mn/bio/cees-bioinf).
+
+Feel free to reuse this material. To the extent possible, it is made available under a [CC0 license](license).
