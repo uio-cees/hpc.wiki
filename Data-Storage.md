@@ -39,7 +39,7 @@ __NOTE: Use compression (gzip, pbzip2) where possible!__
 
 ### Use of NIRD 
 
-Access : See [getting access]() .  FIXME!
+Access : See [getting access](Getting-access).
 
 #### Organisation of the area 
 
