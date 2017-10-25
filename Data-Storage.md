@@ -32,7 +32,6 @@ __NOTE: Use compression (gzip, pbzip2) where possible!__
 
 ##Long term storage of data  
 
-*	Long term storage of data that you generally do not need to access: __NIRD tape__ (time to recover the data: long)
 *	Long term storage of data you may need to access: __NIRD disk__ (time to recover the data: intermediate, rsync to working area )
 *	Data from finished publications: __appropriate database__ (e.g. genbank, SRA), __datadryad__, __figshare__, or __NIRD archive__
 *	Storage of project data ( finished analyses) that you need to access occasionally/regularly : __/projects/cees/in_progress__
@@ -86,64 +85,3 @@ rsync -av cod5.uio.no:/projects/cees/in_progress/path/to/folder_to_copy`
 
 	*__NOTE:__* Adding a trailing slash `/` to the folder_to_copy will only copy its content, not the whole folder!
 
-#### Using the NIRD tape-storage service 
-
-1.	The tape storage is for storing data which is accessed less 	frequently, or duplicating data stored on a disk.
-	As we have a limited number of files that can be stored on tape (100 	per 1TB of tape space), ALWAYS make a compressed tarball of your d	ata first (i.e., before copying to NIRD):
-	
-	`tar -cvzf filename.tgz your_folder`
-
-	This will collect and compress `your_folder`, with all files and 	folders in it (i.e., recursively) into one big file. 
-
-	*__NOTE:__* Please add a clear README to your tarball! NOTE this may 	take a long time, use 'screen'!
-
-	__TIP:__ generate an md5 checksum:
-
-	`md5sum filename.tgz > filename.tgz.md5`
-
-	This allows for checking whether two files are identical (really and 	completely). The program generates a long, unique string that is 		different for each file (one byte difference creates an entirely 	different string).
-
-	*__NOTE:__* This takes a long time for large files, use 'screen'.
-
-	-	Once your file is on NIRD, run the same md5sum command and 	compare the output. Alternatively, run this command:
-	
-	`md5sum --check filename.tgz.md5`
-
-
-
-2.	To copy the tarball to tape
-
-	*__NOTE:__* You have to be logged in to NIRD for this
-
-	`WriteToTape filename.tgz NS9003K projects/yourfolder`
-
-	This will copy the file filename.tgz under `/tape/NS9003K/projects/`	yourfolder
-
-	If you will not keep a copy of the file elsewhere, add the `--	replicate` flag:
-
-	`WriteToTape filename.tgz NS9003K projects/yourfolder --replicate`
-
-	This will, in addition to copying to `/tape/NS9003K/projects/yourfolder`, create a replica under `/replica/NS9003K/projects/yourfolder` (on a different tape)
-
-	You are asked to confirm the job, and be told you will receive an email once the writing is done (the job is queued so you can close the NIRD session if you wish).
-
-3.	To list files stored on tape
-	
-	`lst -la /tape/NS9003K`
-4.	Delete a file from tape
-	
-	`DeleteFromTape /tape/NS9003K/projects/yourfolder/yourfile.tgz`
-5.	Copy a file from tape back to the NIRD disks
-	
-	`cpt /tape/NS9003K/projects/yourfolder/yourfile.tgz /projects/NS9003K/projects/path/to/yourfolder`
-6.	List files inside a tarball
-	
-	`tart /tape/NS9003K/projects/yourfolder/yourfile.tgz`
-7.	Replicating a file which is already on tape
-	
-	`MakeReplica /tape/NS9003K/projects/yourfolder/yourfile.tgz`
-
-	This will request to replicate `/tape/NS9003K/projects/yourfolder/	yourfile.tgz`
-	to `/replica/NS9003K/projects/yourfolder/yourfile.tgz`
-
-8. More commands: See <https://www.norstore.no/services/tape-storage>
