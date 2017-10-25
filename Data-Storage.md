@@ -49,7 +49,7 @@ Access : See [getting access](Getting-access).
 
 *	NOTE that you need a separate password for NIRD, you cannot use  your UiO password. If you don't know your NIRD passwrod, you can reset it at <https://www.metacenter.no/>
 
-*	When you log in, you will be in the folder `/nird/home/halfdanr`, our data is stored in `/projects/NS9003K`
+*	When you log in, you will be in the folder `/nird/home/username`, our data is stored in `/projects/NS9003K`
 
 *	Folders there are:
 	-	454data, \*\*runsIllumina, \*\*runsPacbio -> From the Norwegian Sequencing Centre, __do not touch__
