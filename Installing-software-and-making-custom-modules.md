@@ -1,5 +1,5 @@
-##Software installation
-
+## Software installation
+ 
 Programs that are used by a large number of users at CEES are generally maintained by our IT support, who also create 'modules' for each program installed in `/cluster/software`. On abel and the cod nodes, the standard way to use software is then to load them as modules with e.g.
 
 ```
@@ -32,7 +32,7 @@ Occasionally, however, you might need to use software that is not already availa
 FIXME add correct link, old one: <https://wiki.uio.no/mn/bio/cees-bioinf/index.php/User_manual_cod_nodes#Software>.
 
 
-##Modules  
+## Modules  
 
 In order to keep `/projects/cees/bin/` as organized as possible, it is recommended that programs are installed in sub-directories according to program name and version number, e.g. in `/projects/cees/bin/freebayes/0.9.14/`. 
 
@@ -108,7 +108,7 @@ to start FreeBayes. In this case, you will actually be running `/projects/cees/b
 
 **Note:** see FIXME link [these instructions](https://wiki.uio.no/mn/bio/cees-bioinf/index.php/User_manual_cod_nodes#Setting_up_your_environment) on how to make sure the module system can find our locally installed modules.
 
-##Program version defaults
+## Program version defaults
 
 When multiple versions of the same program are installed, a default version can be specified. For example, there are currently two versions of FreeBayes installed on `/projects/cees/bin/freebayes/` (versions 9.9.2 and 0.9.14), and correspondingly, the modules directory `/projects/cees/bin/modules/freebayes` contains two module files with these version names. In this case, you may want to specify which version should be loaded by default with the following command.
 
