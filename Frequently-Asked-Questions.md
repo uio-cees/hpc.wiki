@@ -4,7 +4,7 @@
 2. ['Almost out of CPU hours' warning](#'Almost-out-of-CPU-hours'-warning)
 
 
-3. [LC_ problems on MAC (e.g. LC_CTYPE](#LC_ problems on MAC (e.g. LC_CTYPE)
+3. [LC_ problems on MAC (e.g. LC_CTYPE](#LC_-problems-on-MAC-(e.g.-LC_CTYPE)
 ###  <a name="Which projects can I submit jobs to on abel?"></a>Which projects can I submit jobs to on abel?
 
 Log in to abel and run
@@ -46,6 +46,6 @@ Solutions:
 - wait for the new allocation period (April 1st or October 1st)
 - if it is still early in the allocation period, suggest we ask for more hours
 
-###  <a name="LC_ problems on MAC (e.g. LC_CTYPE)"></a> LC_ problems on MAC (e.g. LC_CTYPE)
+###  <a name="LC_-problems-on-MAC-(e.g.-LC_CTYPE)"></a> LC_ problems on MAC (e.g.LC_CTYPE)
 
 Some of the MAC users experience a warning when logging in to abel mentioning LC_CTYPE or something similar. Please have a look [here](http://www.uio.no/english/services/it/research/hpc/abel/help/faq/#toc32) for the solution.
