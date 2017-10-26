@@ -4,3 +4,4 @@ This page documents how to use the CEES HPC resources once having access
 * [organisation of cees projects](Organisation-of-the-CEES-projects-area)
 * [installing software and modules](Installing-software-and-making-custom-modules)
 * [Using the cod nodes](Using-the-cod-nodes)
+* [Using abel](Using-abel)
