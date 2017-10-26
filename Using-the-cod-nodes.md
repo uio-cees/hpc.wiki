@@ -161,12 +161,6 @@ NOTE this takes a long time for large files, use 'screen'.
 Once your file is on Nird, run the same md5sum command and compare the output. Alternatively, run this command:
 <pre>md5sum --check filename.tgz.md5</pre>
 
-'''List files inside a tarball'''
-<pre>tart /tape/NS9003K/projects/yourfolder/yourfile.tgz</pre>
-
-NS9003K/projects/yourfolder/yourfile.tgz to /replica/NS9003K/projects/yourfolder/yourfile.tgz
-
-
 ## Software availability
 
 ### Software installed on abel
