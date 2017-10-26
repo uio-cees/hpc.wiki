@@ -5,7 +5,7 @@
 
 
 3. [LC_ problems on MAC (e.g. LC_CTYPE](#LC_-problems-on-MAC-(e.g.-LC_CTYPE)
-###  <a name="Which projects can I submit jobs to on abel?"></a>Which projects can I submit jobs to on abel?
+###  <a name="Which-projects-can-I-submit-jobs-to-on-abel?"></a>Which projects can I submit jobs to on abel?
 
 Log in to abel and run
 
