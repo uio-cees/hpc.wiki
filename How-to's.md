@@ -1,4 +1,4 @@
-Some useful how-to's
+This page documents how to use specific software pipelines
 
 * [PacBio smrtpipe command-line use](How-to-run-smrtpipe.py-on-the-command-line)
 * [Submitting sequences to ENA](Submitting-sequences-to-ENA)
