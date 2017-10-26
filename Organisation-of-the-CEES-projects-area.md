@@ -10,7 +10,7 @@ Set permissions recursively to read, write, and execute for owner and group and 
 
 `chmod -R 770 yourfolder`
 
-Ensures that the chosen permissions are given to new files and folders as well.
+Ensure that the chosen permissions are given to new files and folders as well.
 
 `chmod -R g+s yourfolder`
 
