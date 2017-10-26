@@ -1,4 +1,4 @@
-1. [Which projects can I submit jobs to on abel?](#Which projects can I submit jobs to on abel?)
+1. [Which projects can I submit jobs to on abel?](#Which-projects-can-I-submit-jobs-to-on-abel?)
 
 
 2. ['Almost out of CPU hours' warning](#'Almost out of CPU hours' warning)
@@ -22,7 +22,7 @@ nn9244k
 
 In addition to these two, you can also submit jobs to the (small!) 'uio' queue
 
-###  <a name="'Almost out of CPU hours' warning"></a> 'Almost out of CPU hours' warning
+###  <a name="'Almost-out-of-CPU-hours'-warning"></a> 'Almost out of CPU hours' warning
 
 When submitting a job to the slurm queue, you may see a warning similar to this one:
 
