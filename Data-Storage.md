@@ -1,4 +1,4 @@
-##Organization of the nodes 
+## Organization of the nodes 
 
 All nodes have `abel` (the UiO supercomputer cluster) disks, and your abel home area mounted to them. So, all the files located in /projects are available on the cod nodes, see below. 
 
@@ -7,8 +7,8 @@ In addition, the nodes have local discs, currently:
 * `/node/data` for permanent files, e.g input to your program 
 * `/node/work` --> working area for your programs - see below for details.
 
-##Data storage  
-#####Choosing where to work with your data:  
+## Data storage  
+##### Choosing where to work with your data:  
 
 ![Work And Store](https://cdn.rawgit.com/uio-cees/hpc/501f5592/images/WorkAndStore.svg)
 
@@ -30,7 +30,7 @@ __NOTE: Use compression (gzip, pbzip2) where possible!__
 3. For long-term storage of data you do not need regular access to, please use the NIRD (replacement for norstore) allocation, see below
 
 
-##Long term storage of data  
+## Long term storage of data  
 
 *	Long term storage of data you may need to access: __NIRD disk__ (time to recover the data: intermediate, rsync to working area )
 *	Data from finished publications: __appropriate database__ (e.g. genbank, SRA), __datadryad__, __figshare__, or __NIRD archive__
