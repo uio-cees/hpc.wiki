@@ -46,7 +46,7 @@ ________________________________________________________________________________
 <http://www.pixelbeat.org/cmdline.html>
 
 
-######Learning unix 
+###### Learning unix 
 
 *	Learning unix, material from Software Carpentry:
 <http://software-carpentry.org/v4/shell/index.html> 
@@ -112,7 +112,7 @@ ________________________________________________________________________________
 <http://pandas.pydata.org/>
 
 
-######Python tutorials 
+###### Python tutorials 
 
 * Learn python (interactive):
 <http://www.learnpython.org/>
@@ -139,7 +139,7 @@ ________________________________________________________________________________
 <https://wiki.python.org/moin/BeginnersGuide/Programmers>
 
 ______________________________________________________________________________________________
-###<a name="RSection"></a> R 
+### <a name="RSection"></a> R 
 
 * Starting data analysis/wrangling with R: Things I wish I'd been told: 
 <http://reganmian.net/blog/2014/10/14/starting-data-analysiswrangling-with-r-things-i-wish-id-been-told/> 
