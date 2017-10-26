@@ -69,7 +69,7 @@ Access : See [getting access](Getting-access).
 
 
 
-	######Option 1: 
+	###### Option 1: 
 	When you are logged in on NIRD:
 
 	`cd /projects/NS9003K/projects/path/to/yourfolder
@@ -77,7 +77,7 @@ rsync -av cod5.uio.no:/projects/cees/in_progress/path/to/folder_to_copy`
 
 	*__NOTE:__* The `.` at the end NOTE adding a trailing slash `/` to the `folder_to_copy` will only copy its content, not the whole folder!
 
-	######Option 2: 
+	###### Option 2: 
 	When you are logged in on `abel/cod nodes` :
 
 	`cd /projects/cees/in_progress/path/where/folder_to_copy/is
