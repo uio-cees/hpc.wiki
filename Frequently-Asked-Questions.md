@@ -1,4 +1,11 @@
-## Which projects can I submit jobs to on abel?
+1. [Which projects can I submit jobs to on abel?](#Which projects can I submit jobs to on abel?)
+
+
+2. ['Almost out of CPU hours' warning](#'Almost out of CPU hours' warning)
+
+
+3. [LC_ problems on MAC (e.g. LC_CTYPE](#LC_ problems on MAC (e.g. LC_CTYPE)
+###  <a name="Which projects can I submit jobs to on abel?"></a>Which projects can I submit jobs to on abel?
 
 Log in to abel and run
 
@@ -15,7 +22,7 @@ nn9244k
 
 In addition to these two, you can also submit jobs to the (small!) 'uio' queue
 
-## 'Almost out of CPU hours' warning
+###  <a name="'Almost out of CPU hours' warning"></a> 'Almost out of CPU hours' warning
 
 When submitting a job to the slurm queue, you may see a warning similar to this one:
 
@@ -39,6 +46,6 @@ Solutions:
 - wait for the new allocation period (April 1st or October 1st)
 - if it is still early in the allocation period, suggest we ask for more hours
 
-## LC_ problems on MAC (e.g. LC_CTYPE)
+###  <a name="LC_ problems on MAC (e.g. LC_CTYPE)"></a> LC_ problems on MAC (e.g. LC_CTYPE)
 
 Some of the MAC users experience a warning when logging in to abel mentioning LC_CTYPE or something similar. Please have a look [here](http://www.uio.no/english/services/it/research/hpc/abel/help/faq/#toc32) for the solution.
