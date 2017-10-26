@@ -20,7 +20,7 @@ If you're not already on it, get subscribed to the appropriate mailing lists. We
 
 ##  <a name="Getting-access-to-CPU-hours"></a>Getting access to CPU hours
 
-See [[Main Page#Getting access|getting access]].
+See [](Getting access)[[Main Page#Getting access|getting access]].
 
 ##  <a name="Using-Abel"></a>Using Abel
 
