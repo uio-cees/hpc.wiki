@@ -15,7 +15,7 @@ Ensures that the chosen permissions are given to new files and folders as well.
 
 It is possible to restrict access to a subgroup of those that are inn the seq454 group, please ask Lex Nederbragt.
 
-###Overview of the subfolders of /projects/cees
+### Overview of the subfolders of /projects/cees
 
 Click the image and hover the mouse over a folder to display a description
 
