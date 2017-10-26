@@ -10,8 +10,6 @@
 
 [SLURM](#SLURM)
 
-[SLURM scripts](#SLURM-scripts)
-
 ##  <a name="Introduction"></a>Introduction
 
 We have been given a large allocation on Abel for computational work. This page explains how to get access and start using the resources. All use of Abel needs to draw CPU hours from an allocation.<br/><br/>'''Mailing list'''
