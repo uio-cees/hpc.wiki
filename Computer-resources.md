@@ -1,4 +1,4 @@
-The following computer resources are available, the use of which is explained on this wiki here (FIXME - fix link).
+The following computer resources are available. A user guide for the cod nodes is available [here](Using-the-cod-nodes) and one for abel is available [here](Using-abel).
 
 ![Computer resources](https://cdn.rawgit.com/uio-cees/hpc/501f5592/images/HPC_resources_cees_v1.0.svg)
 
