@@ -26,48 +26,56 @@ See [Getting access](Getting-access)
 
 ### <a name="Interactive-login"></a>Interactive-login
 See also [here](http://www.uio.no/english/services/it/research/hpc/abel/help/user-guide/interactive-logins.html ).
+
 	ssh abel.uio.no
 Getting a single cpu for 11 hrs
+
 	qlogin --account nn9244k --nodes 1 --ntasks-per-node 1
 Same, for 24 hrs
-<pre>qlogin --account nn9244k --nodes 1 --ntasks-per-node 1 --time 24:00:00</pre>
+
+	qlogin --account nn9244k --nodes 1 --ntasks-per-node 1 --time 24:00:00
 <br/>NOTE you are''sharing the node with others'', do no use more than the number of cpus you asked for
 
 NOTE a pipeline of unix commands may use one cpu per command:
-<pre>grep something somefile | sort | uniq -c</pre>
+
+	grep something somefile | sort | uniq -c
 This may use three cpus!
 
 <br/>Getting a whole node with 16 CPUs and 64 GB RAM:
-<pre>qlogin --account nn9244k --nodes 1 --ntasks-per-node 16 --time 24:00:00
-</pre>
+
+	qlogin --account nn9244k --nodes 1 --ntasks-per-node 16 --time 24:00:00
+
 Even though each node has 16 cpus, due to hyperthreading, you can run&nbsp;'''up to 32 processes '''simultaneously
 
 You have a large work area available as well:
-<pre>echo $SCRATCH
-cd $SCRATCH
-</pre>
+	
+	echo $SCRATCH
+	cd $SCRATCH
 Using
-<pre>squeue -u your username
-</pre>
+
+	squeue -u your username
+
 will tell you the job ID, the work area is
-<pre>/work/jobID.d
-</pre>
+
+	/work/jobID.d
+
 '''NOTE''' all data on this area is&nbsp;'''deleted''' once you log out
 
 
 
 Quitting:
-<pre>logout (or ctrl-d)
-</pre>
+
+	logout (or ctrl-d)
+
 ### <a name="Temporary,-fast-access-disk-space-on-Abel"></a>Temporary, fast access disk space on Abel
 
-From the [http://www.uio.no/english/services/it/research/hpc/abel/newsletters/abel-newsletter-3-2013.html#toc3 Abel newsletter #3]:
+From the [Abel newsletter #3](http://www.uio.no/english/services/it/research/hpc/abel/newsletters/abel-newsletter-3-2013.html#toc3):
 <blockquote>'''Update on Abel scratch file-system usage'''<br/>While a job runs, it has access to a temporary scratch directory on the shared file system /work. The directory is individual for each job, is automatically created, and is deleted when the job finishes (or gets requeued). There is no backup of this directory. The name of the directory is stored in the environment variable $SCRATCH, which is set within the job script. If your job is I/O intensive, we strongly recommend copying its work files to $SCRATCH and running the program there.<br/>Sometimes, one needs to use a file for several jobs, or have it available some time after the job finishes. To accommodate this need, we have now created a directory /work/users/$USER for each user, where $USER is the user's user name. The purpose of the directory is to stage files that are needed by more than one job. Files in this directory are automatically deleted after a certain time (currently 45 days). There is no backup of files in /work/users/.<br/></blockquote>
 ### <a name="SLURM"></a>SLURM
 
 #### SLURM scripts
 
-Information coming, until then see [http://www.uio.no/english/services/it/research/hpc/abel/help/user-guide/job-scripts.html here].
+Information coming, until then see [here](http://www.uio.no/english/services/it/research/hpc/abel/help/user-guide/job-scripts.html ).
 
 #### SLURM tips
 
