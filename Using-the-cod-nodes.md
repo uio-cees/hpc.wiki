@@ -21,7 +21,7 @@ Check that you are a member of the group 'seq454' by simply typing:
 <pre>groups</pre>
 If 'seq454' s not listed, please contact Lex Nederbragt.
 
-### Setting up your environment
+### <a name="Setting-up-your-environment"></a>Setting up your environment
 
 #### Making a bash script
 
@@ -169,7 +169,7 @@ A large number of programs is already installed on abel, and can also be used wh
 
 ### Software installed by CEES users
 
-As USIT people are too busy to answer every request for software installation on abel, an increasing amount of software has been installed by CEES users. This software lives in /projects/cees/bin, and in order to keep things organized, we also follow the module system. If you have [properly set up your environment](https://wiki.uio.no/mn/bio/cees-bioinf/index.php/User_manual_cod_nodes#Setting_up_your_environment) above, this type of software also shows up in the list that you see when typing <pre>module avail</pre>. You'll see it at the top of the list, under the heading '--- /projects/cees/bin/modules ---', while the modules maintained by USIT appear below, under heading '--- /cluster/etc/modulefiles ---'. Some software in /projects/cees/bin is not yet accessible through modules, but only cause we haven't gotten around to that yet. If you need to use software that's installed in /projects/cees/bin, but has no module associated with it, please contact Lex or Micha, and we'll prepare one.
+As USIT people are too busy to answer every request for software installation on abel, an increasing amount of software has been installed by CEES users. This software lives in /projects/cees/bin, and in order to keep things organized, we also follow the module system. If you have [properly set up your environment](Setting-up-your-environment) above, this type of software also shows up in the list that you see when typing <pre>module avail</pre>. You'll see it at the top of the list, under the heading '--- /projects/cees/bin/modules ---', while the modules maintained by USIT appear below, under heading '--- /cluster/etc/modulefiles ---'. Some software in /projects/cees/bin is not yet accessible through modules, but only cause we haven't gotten around to that yet. If you need to use software that's installed in /projects/cees/bin, but has no module associated with it, please contact Lex or Micha, and we'll prepare one.
 
 In addition to software installed in /projects/cees/bin/, two more programs are available locally, on single cod nodes only: The Stacks program for RAD tag analysis runs only on cod1, where it has a mysql server dedicated to it. Thus, in order to run Stacks, log in to cod1 first. On cod2, you'll find the smrtportal software for secondary analysis of PacBio runs.
 
