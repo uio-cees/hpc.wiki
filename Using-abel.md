@@ -34,7 +34,7 @@ Getting a single cpu for 11 hrs
 Same, for 24 hrs
 
 	qlogin --account nn9244k --nodes 1 --ntasks-per-node 1 --time 24:00:00
-<br/>NOTE you are''sharing the node with others'', do no use more than the number of cpus you asked for
+<br/>NOTE you are ''sharing the node with others'', do no use more than the number of cpus you asked for
 
 NOTE a pipeline of unix commands may use one cpu per command:
 
