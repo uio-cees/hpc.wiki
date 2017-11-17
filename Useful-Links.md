@@ -11,7 +11,7 @@ Here are some useful websites for cheatsheets and tutorials for:
 3. [R](#RSection)
 
 
-Please add (or suggest) your favourite website! **FIXME-> LINK TO _EDITING WIKI_**
+Please add (or suggest) your favourite website! Click [here] (https://github.com/uio-cees/hpc/wiki/How-to-help-improve-this-wiki) for instruction on how to edit. **FIXME-> LINK TO _EDITING WIKI_**
 
 
 ______________________________________________________________________________________________
