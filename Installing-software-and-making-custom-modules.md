@@ -28,7 +28,7 @@ module load samtools/0.1.19
 A good explanation on how to use modules can be found [here](https://www.uio.no/english/services/it/research/hpc/abel/help/user-guide/modules.html).
 
 ## Installing software
-Occasionally, however, you might need to use software that is not already available on abel, and that might only be used by you alone, or a small group of researchers. In that case, you may not want to bother IT support with the installation and maintenance of that software, but you could install it yourself in the dedicated directory, `/projects/cees/bin/`, see [this page](https://www.uio.no/english/services/it/research/events/nov2015/bh_2015-11-03_installing_software.pdf)
+Occasionally, however, you might need to use software that is not already available on abel, and that might only be used by you alone, or a small group of researchers. In that case, you may not want to bother IT support with the installation and maintenance of that software, but you could install it yourself in the dedicated directory, `/projects/cees/bin/`. Software can be installed in many different ways. It depends on what the developers have decided and the procedure should be found in the documentation. [These slides](https://www.uio.no/english/services/it/research/events/nov2015/bh_2015-11-03_installing_software.pdf) developed by Usit describes installation of R, Python and General Software packages. 
 
 FIXME add correct link, old one: <https://wiki.uio.no/mn/bio/cees-bioinf/index.php/User_manual_cod_nodes#Software>.
 
