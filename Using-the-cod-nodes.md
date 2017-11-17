@@ -52,7 +52,7 @@ export PS1="\[$magenta\]\t\[\$reset\]-\[\$cyan\]\u\[\$reset\]@\[\$green\]\h:\[\$
 
 #### Setting up your own project folder(s)
 
-see [https://wiki.uio.no/mn/bio/cees-bioinf/index.php/Organising_your_work this link] for advice on how to set up a folder for your project in /projects/cees/in_progress
+Advice on how to set up a folder for your project in /projects/cees/in_progress is given (here)[Organising-your-work]
 
 
 
