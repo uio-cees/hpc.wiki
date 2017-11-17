@@ -165,7 +165,7 @@ Once your file is on Nird, run the same md5sum command and compare the output. A
 
 ### Software installed on abel
 
-A large number of programs is already installed on abel, and can also be used when logged in to the cod nodes. These programs have been installed and are maintained by people at [http://www.usit.uio.no USIT] and are available for all users of abel (not just CEES). This software is available through the 'module' system, which is explained in more detail in [https://www.uio.no/english/services/it/research/hpc/abel/help/user-guide/modules.html this manual]. If you're logged in to abel or the cod nodes, type <pre>module avail</pre> and you'll see a list of all the available programs (it will take a few seconds until the list is loaded).
+A large number of programs is already installed on abel, and can also be used when logged in to the cod nodes. These programs have been installed and are maintained by people at [USIT](http://www.usit.uio.no) and are available for all users of abel (not just CEES). This software is available through the 'module' system, which is explained in more detail in (this manual)[https://www.uio.no/english/services/it/research/hpc/abel/help/user-guide/modules.html]. If you're logged in to abel or the cod nodes, type <pre>module avail</pre> and you'll see a list of all the available programs (it will take a few seconds until the list is loaded).
 
 ### Software installed by CEES users
 
