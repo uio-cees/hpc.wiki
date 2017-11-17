@@ -27,12 +27,13 @@ module load samtools/0.1.19
 
 A good explanation on how to use modules can be found [here](https://www.uio.no/english/services/it/research/hpc/abel/help/user-guide/modules.html).
 
+## Install software
 Occasionally, however, you might need to use software that is not already available on abel, and that might only be used by you alone, or a small group of researchers. In that case, you may not want to bother IT support with the installation and maintenance of that software, but you could install it yourself in the dedicated directory, `/projects/cees/bin/`, see [this page]()
 
 FIXME add correct link, old one: <https://wiki.uio.no/mn/bio/cees-bioinf/index.php/User_manual_cod_nodes#Software>.
 
 
-## Modules  
+### Writing module files  
 
 In order to keep `/projects/cees/bin/` as organized as possible, it is recommended that programs are installed in sub-directories according to program name and version number, e.g. in `/projects/cees/bin/freebayes/0.9.14/`. 
 
