@@ -50,8 +50,7 @@ It might be possible to install with  package management system RPM (Red Hat Pac
 	$ module purge
 	$ module load intel/2016.0
 	$ module list
-	$ wget \
-	ftp://heasarc.gsfc.nasa.gov/software/fitsio/c/cfitsio3370.tar.gz
+	$ wget \ftp://heasarc.gsfc.nasa.gov/software/fitsio/c/cfitsio3370.tar.gz
 	$ tar xf cfitsio3370.tar.gz
 	$ cd cfitsio/
 	$ less README
