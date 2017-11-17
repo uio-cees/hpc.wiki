@@ -1,4 +1,4 @@
-## Software installation
+## Using modules
  
 Programs that are used by a large number of users at CEES are generally maintained by our IT support, who also create 'modules' for each program installed in `/cluster/software`. On abel and the cod nodes, the standard way to use software is then to load them as modules with e.g.
 
