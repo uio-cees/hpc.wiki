@@ -34,9 +34,9 @@ module use --append /projects/cees/bin/modules
 </pre>
 This is necessary to:
 
-*have access to the commonly used programs and scripts (export PATH=/projects/cees/bin:/projects/cees/scripts:$PATH)
-*help with automatically setting permissions to new files and folders (umask 0002)
-*use our own modules (module use /projects/cees/bin/modules) - see [https://wiki.uio.no/mn/bio/cees-bioinf/index.php/User_manual_cod_nodes#Software_not_installed_yet below]. The '--append' ensures that is the same module is available already on abel, the abel one is chosen, not the local one.
+* have access to the commonly used programs and scripts (export PATH=/projects/cees/bin:/projects/cees/scripts:$PATH)
+* help with automatically setting permissions to new files and folders (umask 0002)
+* use our own modules (module use /projects/cees/bin/modules) - see [https://wiki.uio.no/mn/bio/cees-bioinf/index.php/User_manual_cod_nodes#Software_not_installed_yet below]. The '--append' ensures that is the same module is available already on abel, the abel one is chosen, not the local one.
 
 Save the file and exit the terminal-based text editor.
 
