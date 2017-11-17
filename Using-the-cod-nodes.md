@@ -52,7 +52,7 @@ export PS1="\[$magenta\]\t\[\$reset\]-\[\$cyan\]\u\[\$reset\]@\[\$green\]\h:\[\$
 
 #### Setting up your own project folder(s)
 
-Advice on how to set up a folder for your project in /projects/cees/in_progress is given (here)[Organising-your-work]
+Advice on how to set up a folder for your project in /projects/cees/in_progress is given [here](Organising-your-work)
 
 
 
