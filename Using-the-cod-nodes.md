@@ -96,8 +96,8 @@ All nodes have 'abel' (the UiO supercomputer cluster) disks, and your abel home 
 * for a long running program, or one that generates a lot of data over a long time, use the locally attached /data and /work 
 * once the long running job is done, you can move the data you want to keep to /projects/cees 
 * NOTE having your program write a lot over a long time to a file on /projects/cees causes problems for the backup system, as the file may be changed during backup 
-* NOTE use compression (gzip, [http://www.uio.no/english/services/it/research/hpc/abel/help/software/pbzip2.html pbzip2]) where possible!
-*for long-term storage of data you do not need regular access to, please use the norstore allocation, see below
+* NOTE use compression (gzip, [pbzip2](http://www.uio.no/english/services/it/research/hpc/abel/help/software/pbzip2.html)) where possible!
+* for long-term storage of data you do not need regular access to, please use the norstore allocation, see below
 
 ### Long term storage of data
 
