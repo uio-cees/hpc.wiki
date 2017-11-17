@@ -175,7 +175,7 @@ In addition to software installed in /projects/cees/bin/, two more programs are 
 
 ### Software not installed yet
 
-If you need to use software that's not installed on abel and the cod nodes yet, there are two ways to make it available. If you're not the only one who needs this software and it is likely to be used by many researchers, it might be worth asking people at USIT whether they could install it for you. To do so, send an email to [mailto:hpc-drift@usit.uio.no hpc-drift@usit.uio.no] with a polite request, and they'll see what they can do. If you seem to be the only one interested in this software, or if USIT people are too busy to care, you can install the program yourself, in /projects/cees/bin/, and with the corresponding module. To do so, please see the instructions given [https://wiki.uio.no/mn/bio/cees-bioinf/index.php/Software_and_modules here].
+If you need to use software that's not installed on abel and the cod nodes yet, there are two ways to make it available. If you're not the only one who needs this software and it is likely to be used by many researchers, it might be worth asking people at USIT whether they could install it for you. To do so, send an email to [mailto:hpc-drift@usit.uio.no hpc-drift@usit.uio.no] with a polite request, and they'll see what they can do. If you seem to be the only one interested in this software, or if USIT people are too busy to care, you can install the program yourself, in /projects/cees/bin/, and with the corresponding module. To do so, please see the instructions given [here](Installing-software-and-making-custom-modules).
 
 '''Note:''' all nodes run Red Hat Enterprise Linux version 6, except cod2, which uses version 5 (normally, you will not notice this)
 
@@ -188,16 +188,16 @@ If you are used to submit jobs through a slurm script, this will not work on the
 ### Job scripts
 
 You can use a job script: collect a bunch of commands and put them in an executable file. Run the command with 
-<pre>source yourcommands.sh</pre>
+`source yourcommands.sh`
 
 ### Using screen
 
 If you are starting a long running job you cannot close the terminal window because the job will be cancelled. Instead create a 'screen' in the terminal window from which you start to run the job: type 
-<pre>screen</pre> 
+`screen` 
 You now started a 'new' terminal. Start your job in this new window. After you have started your job you can detach from this screen by pressing ctrl-a-d (The CTRL key with the 'a' key, followed by the 'd' key). Now you're back in the terminal where you started. You can close this terminal or even the computer and the 'new' terminal will still exist and continue to run your job. You can start multiple hidden windows by just repeating this procedure. If you want to get back into the now hidden screen type 
-<pre>screen -rd</pre>
+`screen -rd`
 If you have multiple hidden windows this command will give you a list of the windows available. To choose one of the windows just add the window-number after the command. 
-<pre>screen -rd 45142.pts-15.cod4</pre>
+`screen -rd 45142.pts-15.cod4`
 When your job is finished you need to close the hidden window by typing exit instead of ctrl-a-d
 
 
