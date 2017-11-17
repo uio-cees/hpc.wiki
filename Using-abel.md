@@ -12,7 +12,9 @@
 
 ##  <a name="Introduction"></a>Introduction
 
-We have been given a large allocation on Abel for computational work. This page explains how to get access and start using the resources. All use of Abel needs to draw CPU hours from an allocation.<br/><br/>'''Mailing list'''
+We have been given a large allocation on Abel for computational work. This page explains how to get access and start using the resources. All use of Abel needs to draw CPU hours from an allocation.<br/><br/>
+
+###Mailing list
 
 If you're not already on it, get subscribed to the appropriate mailing lists. We use this list to distribute information on the use of the CEES HPC resources - both our own nodes and the CPU allocation on Abel. See [this page](Mailing-lists), then come back here.
 
@@ -41,8 +43,6 @@ This may use three cpus!
 <pre>qlogin --account nn9244k --nodes 1 --ntasks-per-node 16 --time 24:00:00
 </pre>
 Even though each node has 16 cpus, due to hyperthreading, you can run&nbsp;'''up to 32 processes '''simultaneously
-
-
 
 You have a large work area available as well:
 <pre>echo $SCRATCH
