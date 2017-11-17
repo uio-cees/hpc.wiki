@@ -26,11 +26,9 @@ See [Getting access](Getting-access)
 
 ### <a name="Interactive-login"></a>Interactive-login
 See also [here](http://www.uio.no/english/services/it/research/hpc/abel/help/user-guide/interactive-logins.html ).
-<pre>ssh abel.uio.no
-</pre>
+	ssh abel.uio.no
 Getting a single cpu for 11 hrs
-<pre>qlogin --account nn9244k --nodes 1 --ntasks-per-node 1
-</pre>
+	qlogin --account nn9244k --nodes 1 --ntasks-per-node 1
 Same, for 24 hrs
 <pre>qlogin --account nn9244k --nodes 1 --ntasks-per-node 1 --time 24:00:00</pre>
 <br/>NOTE you are''sharing the node with others'', do no use more than the number of cpus you asked for
