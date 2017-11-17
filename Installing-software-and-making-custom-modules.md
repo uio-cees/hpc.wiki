@@ -28,7 +28,52 @@ module load samtools/0.1.19
 A good explanation on how to use modules can be found [here](https://www.uio.no/english/services/it/research/hpc/abel/help/user-guide/modules.html).
 
 ## Installing software
-Occasionally, however, you might need to use software that is not already available on abel, and that might only be used by you alone, or a small group of researchers. In that case, you may not want to bother IT support with the installation and maintenance of that software, but you could install it yourself in the dedicated directory, `/projects/cees/bin/`. Software can be installed in many different ways. It depends on what the developers have decided and the procedure should be found in the documentation. [These slides](https://www.uio.no/english/services/it/research/events/nov2015/bh_2015-11-03_installing_software.pdf) developed by Usit describes installation of R, Python and General Software packages. 
+Occasionally, however, you might need to use software that is not already available on abel, and that might only be used by you alone, or a small group of researchers. In that case, you may not want to bother IT support with the installation and maintenance of that software, but you could install it yourself in the dedicated directory, `/projects/cees/bin/`. If a package depends on some software or library that is installed on
+Abel, use module load before installing it, and before using it later
+
+## Different Types of Installs
+Software can be installed in many different ways. It depends on what the developers have decided and the procedure should be found in the documentation.
+
+ Some common types of installs:
+ 
+  * GNU Autoconf based
+  * Cmake based
+  * Manually written Make file
+  * Binary install in Tar og Zip file
+
+Note: Ubuntu/Debian binary packages cannot be installed, since Abel and Colossus run RedHat (CentOS).
+
+It might be possible to install with  package management system RPM (Red Hat Package Manager), but it is tricky.
+
+### GNU Autoconf Based Install
+
+	$ module purge
+	$ module load intel/2016.0
+	$ module list
+	$ wget \
+	ftp://heasarc.gsfc.nasa.gov/software/fitsio/c/cfitsio3370.tar.gz
+	$ tar xf cfitsio3370.tar.gz
+	$ cd cfitsio/
+	$ less README
+	$ ./configure --prefix=$HOME/cfitsio
+	$ make
+	$ make install
+	
+Some packages have a make check to test the build. Some packages can be run from the build area without using make
+install. See ./configure --help for more options
+
+### Cmake or Manual Makefile
+* The documentation (README, INSTALL, etc.) should give you the information needed.
+* With cmake, one can choose installation directory with `cmake -DCMAKE_INSTALL_PREFIX=/the/path`.
+* Well written Make les use a variable to control the installation directory. Then one can use make VARIABLE=/the/path install to build and install.
+* If the Make le uses an environment variable, one can set it with export VARIABLE=/the/path before running make.
+* If the installation directory is hard coded in the Make file, one must edit the file.
+
+### Binary Installs
+* Usually Tar or Zip  files.
+* Often, one only needs to unpack the  les. Optionally, one can rename the directory, or copy the extracted  les to the desired directory.
+* Tip: First check whether the  le unpacks in a subdirectory or into the current directory (tar tvf file.tar.gz or unzip -t file.zip).
+* There is a risk that the programs need libraries that are missing, too old or too new on cluster. Then one needs to install these as well, or switch to installing from source, if possible.
 
 FIXME add correct link, old one: <https://wiki.uio.no/mn/bio/cees-bioinf/index.php/User_manual_cod_nodes#Software>.
 
