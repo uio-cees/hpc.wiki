@@ -10,7 +10,7 @@ If you would like to add your genome, provided that it resulted from research pe
 * a short description (one or a few sentences is enough) stating the common name, latin name, and literature reference (manuscript in preparation, or preprint, is fine too)
 * a fasta file with the DNA sequences
 * a GFF file with the corresponding annotation, using the same sequence identifiers as the fasta file
-* we can optionally add genomic tracks (transcriptome data, aligned reads, SNPs etc) provided these are provided in the correct format
+* we can optionally add genomic tracks (transcriptome data, aligned reads, SNPs etc) provided these are made available in the correct format
 
 Send this information, and instructions on how to access the files, to Lex Nederbragt: lex.nederbragt@ibv.uio.no
 
