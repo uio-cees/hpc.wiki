@@ -8,6 +8,7 @@ If you would like to add your genome, provided that it resulted from research pe
 
 * contact person that can be listed with the browser, in case someone has a question about your genome
 * a short description (one or a few sentences is enough) stating the common name, latin name, and literature reference (manuscript in preparation, or preprint, is fine too)
+* what to use in the URL as genome name: URLs start with http://cees-genomes.hpc.uio.no/gb2/gbrowse/ followed by your genome name, e.g. house_sparrow, so that the final URL becomes http://cees-genomes.hpc.uio.no/gb2/gbrowse/house_sparrow/
 * a fasta file with the DNA sequences
 * a GFF file with the corresponding annotation, using the same sequence identifiers as the fasta file
 * we can optionally add genomic tracks (transcriptome data, aligned reads, SNPs etc) provided these are made available in the correct format
