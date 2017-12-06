@@ -11,7 +11,10 @@ Here are some useful websites for cheatsheets and tutorials for:
 3. [R](#RSection)
 
 
-Please add (or suggest) your favourite website! Click [here](https://github.com/uio-cees/hpc/wiki/How-to-help-improve-this-wiki) for instruction on how to edit. **FIXME-> LINK TO _EDITING WIKI_**
+4. [Courses](#CoursesSection)
+
+
+Please add (or suggest) your favourite website! Click [here](https://github.com/uio-cees/hpc/wiki/How-to-help-improve-this-wiki) for instructions on how to edit.
 
 
 ______________________________________________________________________________________________
@@ -143,3 +146,8 @@ ________________________________________________________________________________
 
 * Starting data analysis/wrangling with R: Things I wish I'd been told: 
 <http://reganmian.net/blog/2014/10/14/starting-data-analysiswrangling-with-r-things-i-wish-id-been-told/> 
+
+______________________________________________________________________________________________
+### <a name="CoursesSection"></a> Courses 
+
+* List of Elixir courses: https://www.elixir-europe.org/events
