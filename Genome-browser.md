@@ -1,4 +1,4 @@
-CEES owns a server that allows us to set up genome browsers for the genomes that result from research performed at CEES. A genome browser is a graphical interface for viewing and accessing genomic data for a species. 
+CEES owns a server that allows us to set up genome browsers for the genomes that result from research performed at CEES. A genome browser is a graphical interface for viewing and accessing genomic data for a species. CEES collaborate with the ELIXIR-Norway node at NMBU to set up genome browsers each genome.
 
 The list of Genomes Browsers for CEES projects is [here](http://www.mn.uio.no/cees/english/research/about/infrastructure/genome-browser/index.html).
 
