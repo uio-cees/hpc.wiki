@@ -6,7 +6,7 @@ This service allows you to share large datafiles through a website behind a user
 * prepare your data file(s), preferably as one or a few compressed so-called 'tarballs'. For instructions, check out [this page](https://github.com/uio-cees/hpc/wiki/Using-the-cod-nodes#create-tarball-before-uploading-to-nird)
 * TIP: create a so-called md5checksum, see the above page
 * login to NiRD with `ssh login.nird.sigma2.no`. 
-  * If you *do not* have access to NiRD yet, check out [this page](https://github.com/uio-cees/hpc/wiki/Getting-access)
+  * If you *do not* have access to NiRD (yet), contact Lex Nederbragt
 * create a folder *starting with your name* on NiRD in `/projects/NS9003K/www/cees-data`, e.g. `Vibeke_data_for_Fred_2018`
 * place the compressed tarball(s) with the data to be delivered in that folder
 * also place the md5checkum of the files there
