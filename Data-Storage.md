@@ -65,7 +65,7 @@ Access : See [getting access](Getting-access).
 
 *	Use 'screen' (Only possible with option 2)
 
-*	See note on tarballs and md5 sums below
+*	See note on tarballs and md5 sums at [this page](https://github.com/uio-cees/hpc/wiki/Using-the-cod-nodes#create-tarball-before-uploading-to-nird)
 
 
 
