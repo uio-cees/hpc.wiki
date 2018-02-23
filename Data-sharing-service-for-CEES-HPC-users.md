@@ -9,6 +9,7 @@ This service allows you to share large datafiles through a website behind a user
   * If you *do not* have access to NiRD (yet), contact Lex Nederbragt
 * create a folder *starting with your name* on NiRD in `/projects/NS9003K/www/cees-data`, e.g. `Vibeke_data_for_Fred_2018`
 * place the compressed tarball(s) with the data to be delivered in that folder
+  * see [this page](https://github.com/uio-cees/hpc/wiki/Data-Storage#to-copy-filesfolders-to-nird) for tips on how to move/copy your files using `rsync`
 * also place the md5checkum of the files there
 * find a suitable username (short, no spaces) and a good password, for example using an online password generator (also see 'tip' below) and write them down (e.g., in the email you will send the person who should receive the data)
 * copy the `.htaccess` file in the `/projects/NS9003K/www/cees-data/template` folder to your folder
