@@ -4,6 +4,7 @@
 * [User guide](User-guide)
 * [Organising your work](Organising-your-work)
 * [The CEES Genome Browsers](Genome-browser)
+* [Service for sharing large files with others](Data-sharing-service-for-CEES-HPC-users)
 * [How-to's](How-to's)
 * [FAQ](Frequently-Asked-Questions)
 * [Useful links](Useful-links)
