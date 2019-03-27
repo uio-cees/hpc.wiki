@@ -187,3 +187,7 @@ where, again, the first line allows interpretation of this file as a module file
 
 
 FIXME explain the need to add `module use --append /projects/cees/bin/modules` to `.bash_login` file to enable us of local modules
+
+
+ADDITIONAL DEPENDENCIES
+It can occur that an application require additional or specific modules in order to function well. This can be easily accounted for by loading the required modules _within_ the module script file. 
