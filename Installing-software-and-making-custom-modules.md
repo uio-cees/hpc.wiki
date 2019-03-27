@@ -190,4 +190,5 @@ FIXME explain the need to add `module use --append /projects/cees/bin/modules` t
 
 
 ADDITIONAL DEPENDENCIES
-It can occur that an application require additional or specific modules in order to function well. This can be easily accounted for by loading the required modules _within_ the module script file. 
+
+It can occur that an application requires additional or specific module versions in order to function correctly. Such dependencies can be easily accounted for by loading the required modules _within_ the module script file of the program itself. 
